@@ -1,0 +1,119 @@
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------< com.finance:finance-apigateway >-------------------
+[INFO] Building finance-apigateway 0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] >>> spring-boot:3.1.0:run (default-cli) > test-compile @ finance-apigateway >>>
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ finance-apigateway ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.11.0:compile (default-compile) @ finance-apigateway ---
+[INFO] Changes detected - recompiling the module! :source
+[INFO] Compiling 9 source files with javac [debug release 17] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ finance-apigateway ---
+[INFO] skip non existing resourceDirectory e:\WORKSPACE\apigateway\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.11.0:testCompile (default-testCompile) @ finance-apigateway ---
+[INFO] Changes detected - recompiling the module! :dependency
+[INFO] Compiling 1 source file with javac [debug release 17] to target\test-classes
+[INFO] 
+[INFO] <<< spring-boot:3.1.0:run (default-cli) < test-compile @ finance-apigateway <<<
+[INFO] 
+[INFO] 
+[INFO] --- spring-boot:3.1.0:run (default-cli) @ finance-apigateway ---
+[INFO] Attaching agents: []
+Picked up JAVA_TOOL_OPTIONS: -Dstdout.encoding=UTF-8 -Dstderr.encoding=UTF-8
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.0)
+
+2026-04-30T08:02:45.291+05:30  INFO 22304 --- [  restartedMain] c.e.apigateway.ApigatewayApplication     : Starting ApigatewayApplication using Java 21.0.11 with PID 22304 (e:\WORKSPACE\apigateway\target\classes started by Subhiksha in e:\WORKSPACE\apigateway)
+2026-04-30T08:02:45.294+05:30  INFO 22304 --- [  restartedMain] c.e.apigateway.ApigatewayApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-04-30T08:02:45.351+05:30  INFO 22304 --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : Devtools property defaults active! Set 'spring.devtools.add-properties' to 'false' to disable
+2026-04-30T08:02:45.351+05:30  INFO 22304 --- [  restartedMain] .e.DevToolsPropertyDefaultsPostProcessor : For additional web related logging consider setting the 'logging.level.web' property to 'DEBUG'
+2026-04-30T08:02:46.643+05:30  INFO 22304 --- [  restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=cf45bf2c-fb6a-3971-914d-cd689f957de5
+2026-04-30T08:02:46.740+05:30  INFO 22304 --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-04-30T08:02:46.741+05:30  INFO 22304 --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-04-30T08:02:46.742+05:30  INFO 22304 --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-04-30T08:02:47.196+05:30  INFO 22304 --- [  restartedMain] ctiveUserDetailsServiceAutoConfiguration : 
+
+Using generated security password: 1e6132dc-eb15-408f-85bc-3c75b850287b
+
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-04-30T08:02:47.857+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-04-30T08:02:47.858+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-04-30T08:02:47.858+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-04-30T08:02:47.858+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-04-30T08:02:47.945+05:30 DEBUG 22304 --- [  restartedMain] o.s.w.r.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-30T08:02:48.044+05:30  INFO 22304 --- [  restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-30T08:02:48.082+05:30 DEBUG 22304 --- [  restartedMain] o.s.w.r.r.m.a.ControllerMethodResolver   : ControllerAdvice beans: none
+2026-04-30T08:02:48.118+05:30 DEBUG 22304 --- [  restartedMain] o.s.w.s.adapter.HttpWebHandlerAdapter    : enableLoggingRequestDetails='false': form data and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-04-30T08:02:48.239+05:30  WARN 22304 --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-04-30T08:02:48.248+05:30  INFO 22304 --- [  restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-04-30T08:02:48.277+05:30  WARN 22304 --- [  restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-04-30T08:02:48.438+05:30  INFO 22304 --- [  restartedMain] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+2026-04-30T08:02:48.536+05:30  INFO 22304 --- [  restartedMain] c.e.apigateway.ApigatewayApplication     : Started ApigatewayApplication in 3.84 seconds (process running for 4.456)
+2026-04-30T08:05:01.181+05:30  INFO 22304 --- [   File Watcher] rtingClassPathChangeChangedEventListener : Restarting due to 4 class path changes (0 additions, 0 deletions, 4 modifications)
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+ :: Spring Boot ::                (v3.1.0)
+
+2026-04-30T08:05:01.320+05:30  INFO 22304 --- [  restartedMain] c.e.apigateway.ApigatewayApplication     : Starting ApigatewayApplication using Java 21.0.11 with PID 22304 (e:\WORKSPACE\apigateway\target\classes started by Subhiksha in e:\WORKSPACE\apigateway)
+2026-04-30T08:05:01.320+05:30  INFO 22304 --- [  restartedMain] c.e.apigateway.ApigatewayApplication     : No active profile set, falling back to 1 default profile: "default"
+2026-04-30T08:05:01.669+05:30  INFO 22304 --- [  restartedMain] o.s.cloud.context.scope.GenericScope     : BeanFactory id=cf45bf2c-fb6a-3971-914d-cd689f957de5
+2026-04-30T08:05:01.677+05:30  INFO 22304 --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-04-30T08:05:01.677+05:30  INFO 22304 --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig' of type [org.springframework.cloud.client.loadbalancer.reactive.LoadBalancerBeanPostProcessorAutoConfiguration$ReactorDeferringLoadBalancerFilterConfig] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-04-30T08:05:01.678+05:30  INFO 22304 --- [  restartedMain] trationDelegate$BeanPostProcessorChecker : Bean 'reactorDeferringLoadBalancerExchangeFilterFunction' of type [org.springframework.cloud.client.loadbalancer.reactive.DeferringLoadBalancerExchangeFilterFunction] is not eligible for getting processed by all BeanPostProcessors (for example: not eligible for auto-proxying)
+2026-04-30T08:05:01.717+05:30  INFO 22304 --- [  restartedMain] ctiveUserDetailsServiceAutoConfiguration : 
+
+Using generated security password: aee110fd-e9fd-42f5-b96f-a83b1521d7df
+
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [After]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Before]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Between]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Cookie]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Header]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Host]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Method]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Path]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Query]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [ReadBody]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [RemoteAddr]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [XForwardedRemoteAddr]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [Weight]
+2026-04-30T08:05:01.833+05:30  INFO 22304 --- [  restartedMain] o.s.c.g.r.RouteDefinitionRouteLocator    : Loaded RoutePredicateFactory [CloudFoundryRouteService]
+2026-04-30T08:05:01.858+05:30 DEBUG 22304 --- [  restartedMain] o.s.w.r.handler.SimpleUrlHandlerMapping  : Patterns [/webjars/**, /**] in 'resourceHandlerMapping'
+2026-04-30T08:05:01.892+05:30  INFO 22304 --- [  restartedMain] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint(s) beneath base path '/actuator'
+2026-04-30T08:05:01.897+05:30 DEBUG 22304 --- [  restartedMain] o.s.w.r.r.m.a.ControllerMethodResolver   : ControllerAdvice beans: none
+2026-04-30T08:05:01.902+05:30 DEBUG 22304 --- [  restartedMain] o.s.w.s.adapter.HttpWebHandlerAdapter    : enableLoggingRequestDetails='false': form data and headers will be masked to prevent unsafe logging of potentially sensitive data
+2026-04-30T08:05:01.931+05:30  WARN 22304 --- [  restartedMain] o.s.b.d.a.OptionalLiveReloadServer       : Unable to start LiveReload server
+2026-04-30T08:05:01.938+05:30  INFO 22304 --- [  restartedMain] DiscoveryClientOptionalArgsConfiguration : Eureka HTTP Client uses RestTemplate.
+2026-04-30T08:05:01.949+05:30  WARN 22304 --- [  restartedMain] iguration$LoadBalancerCaffeineWarnLogger : Spring Cloud LoadBalancer is currently working with the default cache. While this cache implementation is useful for development and tests, it's recommended to use Caffeine cache in production.You can switch to using Caffeine cache, by adding it and org.springframework.cache.caffeine.CaffeineCacheManager to the classpath.
+2026-04-30T08:05:01.976+05:30  INFO 22304 --- [  restartedMain] o.s.b.web.embedded.netty.NettyWebServer  : Netty started on port 8080
+2026-04-30T08:05:02.008+05:30  INFO 22304 --- [  restartedMain] c.e.apigateway.ApigatewayApplication     : Started ApigatewayApplication in 0.754 seconds (process running for 137.929)
+2026-04-30T08:05:02.011+05:30  INFO 22304 --- [  restartedMain] .ConditionEvaluationDeltaLoggingListener : Condition evaluation unchanged
